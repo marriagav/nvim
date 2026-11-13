@@ -1,7 +1,6 @@
 local plugins = {
 	-- Core libraries
 	"https://github.com/nvim-lua/plenary.nvim",
-	"https://github.com/christoomey/vim-tmux-navigator",
 
 	-- Telescope
 	"https://github.com/nvim-telescope/telescope.nvim",
