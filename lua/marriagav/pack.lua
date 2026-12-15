@@ -32,9 +32,6 @@ local plugins = {
 	-- Editing
 	"https://github.com/nvim-mini/mini.nvim",
 
-	-- AI
-	"https://github.com/shabaraba/vibing.nvim",
-
 	-- Personal-only
 	"https://github.com/stevearc/conform.nvim",
 	"https://github.com/mfussenegger/nvim-lint",
